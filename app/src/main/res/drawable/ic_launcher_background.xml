@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- 渐变背景：深紫到靛蓝 -->
+    <group>
+        <path
+            android:pathData="M0,0h108v108H0z"
+            android:fillColor="#1A0533" />
+
+        <!-- 左下到右上的渐变光晕 -->
+        <path
+            android:pathData="M0,108 Q54,54 108,0 L108,108z"
+            android:fillColor="#0D47A1"
+            android:fillAlpha="0.3" />
+
+        <!-- 中心光晕 -->
+        <path
+            android:pathData="M54,54m-45,0a45,45 0,1,1 90,0a45,45 0,1,1 -90,0"
+            android:fillColor="#7C4DFF"
+            android:fillAlpha="0.15" />
+
+        <!-- 小星点装饰 -->
+        <path
+            android:pathData="M22,25 l1.2,0 l0,1.2 l-1.2,0z"
+            android:fillColor="#B388FF"
+            android:fillAlpha="0.6" />
+        <path
+            android:pathData="M85,32 l1,0 l0,1 l-1,0z"
+            android:fillColor="#82B1FF"
+            android:fillAlpha="0.5" />
+        <path
+            android:pathData="M30,80 l0.8,0 l0,0.8 l-0.8,0z"
+            android:fillColor="#B388FF"
+            android:fillAlpha="0.4" />
+        <path
+            android:pathData="M78,78 l1,0 l0,1 l-1,0z"
+            android:fillColor="#82B1FF"
+            android:fillAlpha="0.5" />
+        <path
+            android:pathData="M18,55 l0.6,0 l0,0.6 l-0.6,0z"
+            android:fillColor="#B388FF"
+            android:fillAlpha="0.3" />
+        <path
+            android:pathData="M90,60 l0.8,0 l0,0.8 l-0.8,0z"
+            android:fillColor="#82B1FF"
+            android:fillAlpha="0.4" />
+    </group>
+</vector>

@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!--
+        AI助手图标前景：
+        - 中心：抽象大脑/芯片造型（代表AI智能）
+        - 右下：画笔笔触（代表AI绘图）
+        - 顶部：星光闪烁（代表AI创造力）
+        安全区域: 24~84 (中心60x60)
+    -->
+
+    <!-- ===== 主体：AI大脑/聊天气泡融合体 ===== -->
+    <!-- 圆润气泡主体 -->
+    <path
+        android:pathData="M54,36 C64,36 72,40 72,48 C72,53 68,57 63,59 L63,64 L57,59 C56,59 55,59 54,59 C44,59 36,55 36,48 C36,40 44,36 54,36z"
+        android:fillColor="#E1BEE7"
+        android:fillAlpha="0.95" />
+
+    <!-- 气泡内部光泽 -->
+    <path
+        android:pathData="M54,38 C62,38 69,41.5 70,47 C70,43 63,39 54,39 C46,39 39,42.5 39,47 C39,42 46,38 54,38z"
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.3" />
+
+    <!-- ===== AI 电路纹路（气泡内部） ===== -->
+    <!-- 中心节点 -->
+    <path
+        android:pathData="M54,47m-3,0a3,3 0,1,1 6,0a3,3 0,1,1 -6,0"
+        android:fillColor="#7C4DFF" />
+    <path
+        android:pathData="M54,47m-1.5,0a1.5,1.5 0,1,1 3,0a1.5,1.5 0,1,1 -3,0"
+        android:fillColor="#B388FF" />
+
+    <!-- 左节点 -->
+    <path
+        android:pathData="M44,44m-2,0a2,2 0,1,1 4,0a2,2 0,1,1 -4,0"
+        android:fillColor="#7C4DFF" />
+    <!-- 右节点 -->
+    <path
+        android:pathData="M64,44m-2,0a2,2 0,1,1 4,0a2,2 0,1,1 -4,0"
+        android:fillColor="#7C4DFF" />
+    <!-- 左下节点 -->
+    <path
+        android:pathData="M46,52m-1.5,0a1.5,1.5 0,1,1 3,0a1.5,1.5 0,1,1 -3,0"
+        android:fillColor="#536DFE" />
+    <!-- 右下节点 -->
+    <path
+        android:pathData="M62,52m-1.5,0a1.5,1.5 0,1,1 3,0a1.5,1.5 0,1,1 -3,0"
+        android:fillColor="#536DFE" />
+
+    <!-- 连接线 -->
+    <path
+        android:pathData="M46,44 L52,46"
+        android:strokeColor="#7C4DFF"
+        android:strokeWidth="1"
+        android:strokeAlpha="0.7" />
+    <path
+        android:pathData="M56,46 L62,44"
+        android:strokeColor="#7C4DFF"
+        android:strokeWidth="1"
+        android:strokeAlpha="0.7" />
+    <path
+        android:pathData="M53,49 L47,51.5"
+        android:strokeColor="#536DFE"
+        android:strokeWidth="0.8"
+        android:strokeAlpha="0.6" />
+    <path
+        android:pathData="M55,49 L61,51.5"
+        android:strokeColor="#536DFE"
+        android:strokeWidth="0.8"
+        android:strokeAlpha="0.6" />
+
+    <!-- ===== 画笔元素（右下角） ===== -->
+    <!-- 画笔笔杆 -->
+    <path
+        android:pathData="M64,62 L72,70 L70,72 L62,64z"
+        android:fillColor="#FF9800" />
+    <!-- 笔尖 -->
+    <path
+        android:pathData="M62,64 L60,66 L62,67 L64,65z"
+        android:fillColor="#FFD54F" />
+    <!-- 笔触飞溅 -->
+    <path
+        android:pathData="M58,68m-1.2,0a1.2,1.2 0,1,1 2.4,0a1.2,1.2 0,1,1 -2.4,0"
+        android:fillColor="#FF9800"
+        android:fillAlpha="0.6" />
+    <path
+        android:pathData="M56,70m-0.8,0a0.8,0.8 0,1,1 1.6,0a0.8,0.8 0,1,1 -1.6,0"
+        android:fillColor="#FFB74D"
+        android:fillAlpha="0.5" />
+
+    <!-- ===== 顶部星光（代表AI智能） ===== -->
+    <!-- 主星 -->
+    <path
+        android:pathData="M54,30 L55.5,33 L54,32 L52.5,33z"
+        android:fillColor="#FFFFFF" />
+    <path
+        android:pathData="M54,30 L55,31.5 L54,31 L53,31.5z"
+        android:fillColor="#E1BEE7" />
+
+    <!-- 小星星 -->
+    <path
+        android:pathData="M44,33 L44.8,34.5 L44,34 L43.2,34.5z"
+        android:fillColor="#B388FF"
+        android:fillAlpha="0.7" />
+    <path
+        android:pathData="M65,32 L65.6,33.2 L65,32.8 L64.4,33.2z"
+        android:fillColor="#82B1FF"
+        android:fillAlpha="0.7" />
+
+    <!-- 光芒四射线 -->
+    <path
+        android:pathData="M54,27 L54,29"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="0.8"
+        android:strokeAlpha="0.6" />
+    <path
+        android:pathData="M51,29 L52.5,30.5"
+        android:strokeColor="#B388FF"
+        android:strokeWidth="0.6"
+        android:strokeAlpha="0.5" />
+    <path
+        android:pathData="M57,29 L55.5,30.5"
+        android:strokeColor="#B388FF"
+        android:strokeWidth="0.6"
+        android:strokeAlpha="0.5" />
+
+    <!-- ===== 外围轨道环（代表科技感） ===== -->
+    <path
+        android:pathData="M54,47m-20,0a20,12 25,1,1 40,0a20,12 25,1,1 -40,0"
+        android:strokeColor="#B388FF"
+        android:strokeWidth="0.6"
+        android:strokeAlpha="0.25" />
+
+</vector>
